@@ -1,0 +1,84 @@
+{
+  "format": "admin-vault-backup",
+  "version": 1,
+  "exportedAt": "2026-12-03T17:13:32.517Z",
+  "content": {
+    "works": [
+      {
+        "title": "V2",
+        "src": "./work.mp4",
+        "poster": "./foto1.png",
+        "music": ""
+      },
+      {
+        "title": "V3",
+        "src": "./work (2).mp4",
+        "poster": "./foto2.png",
+        "music": ""
+      },
+      {
+        "title": "V1",
+        "src": "./OUSSAMABG.mp4",
+        "poster": "./foto3.png",
+        "music": ""
+      },
+      {
+        "title": "ss",
+        "src": "./OUSSAMABG.mp4",
+        "poster": "./foto3.png",
+        "music": ""
+      }
+    ],
+    "gallery": [
+      {
+        "title": "Video Scene 1",
+        "image": "./foto1.png",
+        "video": "./work.mp4",
+        "glow": "rgba(255, 198, 125, 0.45)"
+      },
+      {
+        "title": "Video Scene 2",
+        "image": "./foto2.png",
+        "video": "./work (2).mp4",
+        "glow": "rgba(164, 206, 235, 0.42)"
+      },
+      {
+        "title": "Video Scene 3",
+        "image": "./foto3.png",
+        "video": "./OUSSAMABG.mp4",
+        "glow": "rgba(232, 152, 92, 0.44)"
+      }
+    ],
+    "info": {
+      "image": "./info.png",
+      "stories": [
+        {
+          "heading": "About Me",
+          "body": "At vedov, I craft visual scenes and edit with a calm touch and attention to detail."
+        },
+        {
+          "heading": "What I Do",
+          "body": "I turn raw ideas and footage into a cohesive, smooth visual experience without unnecessary elements."
+        },
+        {
+          "heading": "What I Offer",
+          "body": "Visual direction, VFX, and interactive design that give every project its own identity."
+        }
+      ]
+    },
+    "contact": {
+      "whatsapp": "212626984232",
+      "instagram": "https://www.instagram.com/v.e.d.o.k?hvrq=aTQ2YXd6NWRiMTdi"
+    }
+  },
+  "messages": [
+    {
+      "name": "saad",
+      "email": "saad@gmail.com",
+      "message": "saaaaaalm",
+      "createdAt": "2026-12-03T17:10:45.464Z"
+    }
+  ],
+  "media": {},
+  "mediaNote": "Uploaded media is embedded in this JSON backup; backups above 150 MB are not supported."
+}
